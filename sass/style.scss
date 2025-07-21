@@ -1,0 +1,180 @@
+
+//  VARIABLES DE DISEÑO
+// ----------------------
+$color-primario: #e63946;       // Rojo vital
+$color-secundario: #f77f00;     // Naranja intenso
+$color-fondo: #1a1a1a;          // Negro suave de fondo
+$color-texto: #01070c;          // Texto claro
+$color-acento: #d62828;         // Rojo oscuro
+$espaciado: 1rem;
+
+
+//  RESET GENERAL
+// ----------------------
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+//  LAYOUT GLOBAL
+// ----------------------
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: $color-fondo;
+  color: $color-texto;
+  line-height: 1.6;
+}
+
+
+//  ENCABEZADO
+// ----------------------
+header {
+  background-color: black;
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  nav a {
+    text-decoration: none;
+    color: white;
+    margin-right: 1rem;
+
+    &:hover {
+      color: $color-primario;
+    }
+  }
+}
+
+
+//  PIE DE PÁGINA
+// ----------------------
+footer {
+  font-size: 0.9rem;
+  background-color: rgb(231, 234, 238);
+  color: $color-texto;
+  text-align: center;
+  padding: 1rem;
+}
+
+
+// ESTILOS DE INDEX
+// ----------------------
+.hero {
+  text-align: center;
+  margin: 2rem auto;
+
+  img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px; //  Imagen en /img/hero.jpg
+    margin-bottom: 1rem;
+  }
+
+  h2 {
+    color: $color-primario;
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    font-size: 1rem;
+    color: $color-texto;
+  }
+}
+
+.imagen-texto {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: 3rem;
+
+  .imagen {
+    flex: 0 0 300px;
+
+    img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px; // Imagen en /img/maquinas.jpg
+    }
+  }
+
+  .texto {
+    flex: 1;
+
+    h3 {
+      color: $color-primario;
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      color: $color-texto;
+    }
+  }
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+
+//  ESTILOS DE SERVICIOS
+// ----------------------
+main h2 {
+  color: $color-primario;
+}
+
+main h4 {
+  color: $color-secundario;
+  margin-top: 1rem;
+}
+
+main p {
+  margin-bottom: $espaciado;
+}
+
+main img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: $espaciado; //  Imagen en /img/maquinas.jpg
+}
+
+// ----------------------
+//  ESTILOS DE CONTACTO
+// ----------------------
+form {
+  label {
+    font-weight: bold;
+    color: $color-texto;
+  }
+
+  input, textarea {
+    border: 1px solid #ccc;
+    padding: 0.75rem;
+    width: 100%;
+    margin-bottom: $espaciado;
+    background-color: #222;
+    color: $color-texto;
+  }
+
+  button {
+    background-color: $color-primario;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1rem;
+
+    &:hover {
+      background-color: darken($color-primario, 10%);
+    }
+  }
+}
+
+main div {
+  margin-top: 2rem;
+  text-align: center;
+  color: $color-texto;
+}
