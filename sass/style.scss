@@ -178,3 +178,36 @@ main div {
   text-align: center;
   color: $color-texto;
 }
+.redes {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+  justify-content: center;
+
+  li a {
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-weight: bold;
+    color: white;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+
+    &.instagram {
+      background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    }
+
+    &.facebook {
+      background-color: #3b5998;
+    }
+
+    &.linkedin {
+      background-color: #0077b5;
+    }
+
+    &:hover {
+      transform: scale(1.1);
+      filter: brightness(1.2);
+    }
+  }
+}
